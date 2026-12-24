@@ -103,13 +103,13 @@
 const characters = [
     {name: "Moonlight Eclipse", description: "Your the main attraction, lights camera a-action...(cough cough), anyways, congrats, you got Moony Loony.So that means you're quite an unforgettable person!Whether that's in a good or bad way is up to you my chaotic good friend."},
     {name: "Katsuha Daikaze", description: "Smart and polished but I bet you got a few secrets people would die to hear.There's a reason you've become like this, and it's only a matter of time when others know why too."},
-    {name: "Character 3", description: "Description goes here."},
-    {name: "Character 4", description: "Description goes here."},
-    {name: "Character 5", description: "Description goes here."},
-    {name: "Character 6", description: "Description goes here."},
-    {name: "Character 7", description: "Description goes here."},
-    {name: "Character 8", description: "Description goes here."},
-    {name: "Character 9", description: "Description goes here."},
+    {name: "Brinda Hearts", description: "Hardworking and loyal, you're quite friendly,approacahable and more talented than you give yourself credit for!"},
+    {name: "DarkSmoke Matter", description: "People might see you as quiet, shy and unninteresting, but we know there's something...darker...underneath the surface.Have fun finding that."},
+    {name: "Diamond Scar the Flash", description: "Bold and adventurous.You'll go as far as you can leap so leap as far as you can!Just remember to look down occasionaly in case you're leaping into a canyon..."},
+    {name: "Angela Craw", description: "Fancy.Shining like a star in the sky, you know no one could ever bring you down.Or at least, you think you know.For your sake I hope you know..."},
+    {name: "Laurel Nes", description: "Description goes here."},
+    {name: "Haley Rainstone", description: "Description goes here."},
+    {name: "Ella Rainstone", description: "Description goes here."},
     {name: "Character 10", description: "Description goes here."},
     {name: "Character 11", description: "Description goes here."},
     {name: "Character 12", description: "Description goes here."},
@@ -137,33 +137,31 @@ const questions = [
     {
         question: "What's your favourate colour(or which colour is it similar to)?",
         answers: [
-            {text: "red", scores: []},
-            {text: "orange", scores: []},
-            {text: "yellow", scores: []},
-            {text: "green", scores: []}
-            {text: "blue", scores: [0, ]} 
-            {text: "purple", scores: []} 
-            {text: "pink", scores: [0, ]} 
-            {text: "black", scores: [1]}
-            {text: "white", scores: []}
-             {text: "brown/beige", scores: []}
+            {text: "red", scores: [2,7,8]},
+            {text: "orange", scores: [7,8]},
+            {text: "yellow", scores: [7,8]},
+            {text: "green", scores: [6,7]}
+            {text: "blue", scores: [0,4,7 ]} 
+            {text: "purple", scores: [4,7]} 
+            {text: "pink", scores: [0,5,7 ]} 
+            {text: "black", scores: [1,3,7]}
+            {text: "white", scores: [5,7]}
+             {text: "brown/beige", scores: [2,7]}
         ]
     },
     {
         question: "How would people describe you (not how you describe you,even if other's opinions are false)?",
         answers: [
-            {text: "the shy and scared kid", scores: []},
-            {text: "the 'popular' or 'mean' one", scores: []},
-            {text: "hot-tempered drama queen", scores: []},
+            {text: "the shy and scared kid", scores: [3]},
+            {text: "the 'popular' or 'mean' one", scores: [5,6,8]},
             {text: "focused and studious", scores: [1]}
-            {text: "whimsical and friendly", scores: []}
-            {text: "ambitious and maybe a bit manipulative", scores: []}
-            {text: "trouble magnet", scores: [0]}
-            {text: "whines and is pretty attention seeking", scores: [0]}
-            {text: "theater kid/strange hobbied child", scores: [0]}
+            {text: "fun and friendly", scores: [2]}
+            {text: "ambitious", scores: [4,8]}
+            {text: "trouble magnet", scores: [0]
+            {text: "theater kid/strange hobbied child", scores: [0,7]}
             {text: "very average dude", scores: []}
             {text: "hootie fruity", scores: [1]}
-            {text: "weird kid/loner", scores: []}
+            {text: "loner", scores: []}
         ]
     },
     {
@@ -171,42 +169,42 @@ const questions = [
         answers: [
             {text: "A wolf.Awoooooo", scores: []},
             {text: "A quiet but prominent moth", scores: [1]},
-            {text: "big colourful butterfly princess", scores: []},
-            {text: "a misunderstood scorpion", scores: []}
+            {text: "big colourful butterfly", scores: [5,6]},
+            {text: "a misunderstood scorpion", scores: [7]}
             {text: "a batty bat", scores: []}
             {text: "an alert lizard", scores: []}
             {text: "sly fox", scores: []}
-            {text: "proud bird or lion", scores: []}
-            {text: "clumsy but venemous when provoked snake", scores: [0]}
+            {text: "proud bird or lion", scores: [2,4,8]}
+            {text: "clumsy but venemous when provoked snake", scores: [0,3]}
         ]
     },
     {
         question: "What's your MAIN life goal?",
         answers: [
-            {text: "to help and take care of others", scores: []},
-            {text: "to explore and have fun", scores: []},
-            {text: "to acheive my goals with any means necessary", scores: [0]},
-            {text: "a life of happiness regardless of wealth", scores: []}
-            {text: "a life of wealth no matter the job or conditions", scores: []}
-            {text: "fame and influence", scores: []}
-            {text: "do what my heart wants me to do no matter the difficulties and setbacks", scores: []}
-            {text: "I JUST WANT TO MAKE IT TO TUESDAY!!!", scores: []}
-            {text: "To prove them all wrong", scores: [1]}
+            {text: "to help and take care of others", scores: [7]},
+            {text: "to explore and have fun", scores: [2,4]},
+            {text: "to acheive my goals with any means necessary", scores: [0,3]},
+            {text: "a life of happiness regardless of wealth", scores: [2]}
+            {text: "a life of wealth no matter the job or conditions", scores: [5]}
+            {text: "fame and influence", scores: [6,8]}
+            {text: "do what my heart wants me to do no matter the difficulties and setbacks", scores: [2,4,7]}
+            {text: "I JUST WANT TO MAKE IT TO TUESDAY!!!", scores: [3]}
+            {text: "To prove them all wrong", scores: [1,]}
         ]
     },
     {
         question: "Which activity sounds best?",
         answers: [
             {text: "Drawing,writing or designing", scores: [0]},
-            {text: "Exploring and learning new things", scores: []},
+            {text: "Exploring and learning new things", scores: [7]},
             {text: "Solving puzzles and magic tricks", scores: [1]},
             {text: "Spending time with friends/socialising", scores: []}
-            {text: "books and tv", scores: []}
+            {text: "books and tv", scores: [3]}
             {text: "coding and gaming", scores: []}
             {text: "music", scores: []}
-            {text: "physical sports/activities", scores: []}
-            {text: "makeup/dress up/cosplay", scores: []}
-            {text: "gossip", scores: []}
+            {text: "physical sports/activities", scores: [2,4]}
+            {text: "makeup/dress up/cosplay", scores: [5,8]}
+            {text: "gossip", scores: [6,8]}
             {text: "studying", scores: []}
             {text: "baking", scores: []}
             {text: "gardening", scores: []}
@@ -216,47 +214,48 @@ const questions = [
         question: "What's your aestetic?",
         answers: [
             {text: "traditional(think cultural)", scores: []},
-            {text: "minimalist(simple and clean)", scores: []},
-            {text: "dark academia/regency(formal and mysterious)", scores: [1]},
-            {text: "cottagecore(soft florals)", scores: []}
-            {text: "casual/comfy", scores: []}
+            {text: "minimalist(simple and clean)", scores: [3,6]},
+            {text: "dark academia/regency(formal and mysterious)", scores: [1,3]},
+            {text: "cottagecore(soft florals)", scores: [5]}
+            {text: "casual/comfy", scores: [2,4]}
             {text: "light academia", scores: []}
-             {text: "decora/scene/gyaru", scores: []}
+             {text: "decora/scene/gyaru(or anything bright)", scores: [7,8]}
              {text: "grungecore", scores: [0]}
         ]
     },
     {
-        question: "What do you resonate with?",
+        question: "What do you resonate with (personality wise)?",
         answers: [
             {text: "great winds and storms", scores: [1]},
-            {text: "calm waters", scores: []},
-            {text: "blazing fire", scores: []},
-            {text: "solar flare", scores: []}
-            {text: "dark smokey abyss", scores: []}
+            {text: "blazing fire", scores: [4,6,8]},
+            {text: "solar flare", scores: [5]}
+            {text: "dark smokey abyss", scores: [3]}
             {text: "quiet night", scores: [0]}
-            {text: "frozen iceland", scores: []}
-            {text: "mother nature", scores: []}
+            {text: "a vibrant coral reef", scores: [7]}
+            {text: "mother nature", scores: [2]}
         ]
     },
     {
         question: "What is your worst quality?",
         answers: [
-            {text: "easily jealous", scores: []},
-            {text: "overthinker", scores: [0]},
+            {text: "easily jealous", scores: [6,8]},
+            {text: "overthinker", scores: [0,3]},
             {text: "pokerface", scores: [1]},
-            {text: "too talkative", scores: []}
+            {text: "too talkative", scores: [7]}
+            {text: "spoilt/attention seeking", scores: [2]}
+            {text: "Overconfident", scores: [4,5]}
         ]
     },
     {
         question: "What kind of character do you think you'd be?",
         answers: [
-            {text: "one of the main characters", scores: [0]},
-            {text: "the villian/antihero", scores: []},
-            {text: "just a sidecharacter", scores: [},
-            {text: "traumatized therapist", scores: []}
-            {text: "doomed platonic/romantic interest", scores: [1]}
-            {text: "the sacrafice", scores: []}
-            {text: "main love interest", scores: []}
+            {text: "one of the main characters", scores: [0,4]},
+            {text: "the villian/antihero", scores: [3,8]},
+            {text: "just a sidecharacter", scores: []},
+            {text: "traumatized therapist", scores: [2]}
+            {text: "doomed platonic/romantic interest", scores: [1,6]}
+            {text: "the sacrifice", scores: [7]}
+            {text: "main love interest", scores: [5]}
         ]
     },
     {
@@ -264,8 +263,15 @@ const questions = [
         answers: [
             {text: "'victory's your only payment' and 'fake it till you make it'", scores: [1]},
             {text: "'One track mind, one track heart, if I fail, I'll fall apart'", scores: [0]},
-            {text: "'make me your radio, tuen me up when you feel low'", scores: [2, 6, 10, 14, 18, 22]},
-            {text: "'those cheerleaders and jocks would be six feet under'", scores: [3, 7, 11, 15, 19, 23, 24]}
+            {text: "'make me your radio, turn me up when you feel low'", scores: [2,]},
+            {text: "'those cheerleaders and jocks would be six feet under'", scores: [3]}
+            {text: "'harder, better, faster, stronger, our work is never over'", scores: [4]}
+            {text: "'I sat alone in my tower you were just honing your powers, now I can see it all'", scores: [5]}
+            {text: "'What's wrong with being confident?'", scores: [6]}
+            {text: "'I'm not scared to be seen, I make no apologies, this is me'", scores: [7]}
+            {text: "'Then we'll burn it all down.My, oh my, look at who ends up bigger this time'", scores: [8]}
+            
+            
         
         ]
     }
