@@ -1,58 +1,25 @@
 
 <!DOCTYPE html>
-<html>
-<head>
-    <title>Random games to try out :) </title>
-    <link rel="stylesheet" href="style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-</head>
-
-<body>
-
-    <header>
-        <a href="index.html">
-            <img src="Miralinx%20og.png" alt="Miralinx Logo"
-                 style="width: 180px; height: auto;">
-        </a>
-    </header>
-
-    <main style="text-align: center; padding: 180px 20px 40px; color: #B99A52;">
-
-        <h1>Miralinx Games!</h1>
-        <p>Welcome to the Miralinx games page!</p>
-        <p>Choose a game below and have fun!</p>
-
-<section style="margin: 50px auto; max-width: 600px;">
-    <h2>Personality Quiz</h2>
-    <p>Which Miralinx character are you?</p>
-
-    <a href="#quiz" style="
-        display: inline-block;
-        background-color: #ef91a7;
-        color: #241923;
-        padding: 15px 30px;
-        border-radius: 10px;
-        text-decoration: none;
-        font-size: 20px;
-        font-weight: bold;
-    ">
-        Take the Quiz!
-    </a>
-</section>
-
-         
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Which first year student are you?</title>
+    <title>Miralinx Games</title>
     <link rel="stylesheet" href="style.css">
 
     <style>
+        body {
+            color: #B99A52;
+        }
+
+        .game-intro {
+            text-align: center;
+            padding: 100px 20px 20px;
+        }
+
         .quiz {
             max-width: 700px;
-            margin: 170px auto 50px;
+            margin: 50px auto;
             padding: 25px;
             text-align: center;
             color: #B99A52;
@@ -82,45 +49,87 @@
         #progress {
             margin-bottom: 20px;
         }
+
+        .start-button {
+            display: inline-block;
+            background-color: #ef91a7;
+            color: #241923;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+        }
     </style>
 </head>
 
 <body>
 
-<div class="quiz" id="quiz">
+    <header>
+        <a href="index.html">
+            <img src="Miralinx%20og.png" alt="Miralinx Logo"
+                 style="width: 180px; height: auto;">
+        </a>
+    </header>
 
-    <h1>So, are you a noble telepath or a simply genius elf?</h1>
-    <p>Answer 10 questions to discover your first year kin, and yes, this includes Flaming (if you know, you know)</p>
+    <main>
 
-    <div id="quizArea">
-        <h2 id="question"></h2>
-        <p id="progress"></p>
-        <div id="answers"></div>
-    </div>
+        <section class="game-intro">
+            <h1>Miralinx Games!</h1>
+            <p>Welcome to the Miralinx games page!</p>
+            <p>Choose a game below and have fun!</p>
 
-    <div id="result">
-        <h2>Your Miralinx character is...</h2>
-        <h1 id="characterName"></h1>
-        <p id="characterDescription"></p>
-        <button onclick="restartQuiz()">Try Again</button>
-    </div>
+            <h2>Personality Quiz</h2>
+            <p>Which Miralinx character are you?</p>
 
-</div>
+            <button class="start-button"
+                onclick="document.getElementById('quiz').scrollIntoView({behavior: 'smooth'});">
+                Take the Quiz!
+            </button>
+        </section>
+
+        <div class="quiz" id="quiz">
+
+            <h1>So, are you a noble telepath or a simply genius elf?</h1>
+            <p>Answer 10 questions to discover your first year kin, and yes, this includes Flaming (if you know, you know).</p>
+
+            <div id="quizArea">
+                <h2 id="question"></h2>
+                <p id="progress"></p>
+                <div id="answers"></div>
+            </div>
+
+            <div id="result">
+                <h2>Your Miralinx character is...</h2>
+                <h1 id="characterName"></h1>
+                <p id="characterDescription"></p>
+                <button onclick="restartQuiz()">Try Again</button>
+            </div>
+
+        </div>
+
+    </main>
 
 <script>
 
 // =================================
 // 25 CHARACTER RESULTS
-// Replace these examples with yours!
 // =================================
 
 const characters = [
-    {name: "Moonlight Eclipse", description: "Your the main attraction, lights camera a-action...(cough cough), anyways, congrats, you got Moony Loony.So that means you're quite an unforgettable person!Whether that's in a good or bad way is up to you my chaotic good friend."},
-    {name: "Katsuha Daikaze", description: "Smart and polished but I bet you got a few secrets people would die to hear.There's a reason you've become like this, and it's only a matter of time when others know why too."},
-    {name: "Brinda Hearts", description: "Hardworking and loyal, you're quite friendly,approacahable and more talented than you give yourself credit for!"},
-    {name: "DarkSmoke Matter", description: "People might see you as quiet, shy and unninteresting, but we know there's something...darker...underneath the surface.Have fun finding that."},
-    {name: "Diamond Scar the Flash", description: "Bold and adventurous.You'll go as far as you can leap so leap as far as you can!Just remember to look down occasionaly in case you're leaping into a canyon..."},
-    {name: "Angela Craw", description: "Fancy.Shining like a star in the sky, you know no one could ever bring you down.Or at least, you think you know.For your sake I hope you know..."},
+    {name: "Moonlight Eclipse", description: "Your the main attraction, lights camera a-action...(cough cough), anyways, congrats, you got Moony Loony. So that means you're quite an unforgettable person! Whether that's in a good or bad way is up to you my chaotic good friend."},
+
+    {name: "Katsuha Daikaze", description: "Smart and polished but I bet you got a few secrets people would die to hear. There's a reason you've become like this, and it's only a matter of time when others know why too."},
+
+    {name: "Brinda Hearts", description: "Hardworking and loyal, you're quite friendly, approachable and more talented than you give yourself credit for!"},
+
+    {name: "DarkSmoke Matter", description: "People might see you as quiet, shy and uninteresting, but we know there's something... darker... underneath the surface. Have fun finding that."},
+
+    {name: "Diamond Scar the Flash", description: "Bold and adventurous. You'll go as far as you can leap so leap as far as you can! Just remember to look down occasionally in case you're leaping into a canyon..."},
+
+    {name: "Angela Craw", description: "Fancy. Shining like a star in the sky, you know no one could ever bring you down. Or at least, you think you know. For your sake I hope you know..."},
+
     {name: "Laurel Nes", description: "Description goes here."},
     {name: "Haley Rainstone", description: "Description goes here."},
     {name: "Ella Rainstone", description: "Description goes here."},
@@ -145,150 +154,160 @@ const characters = [
 // =================================
 // QUESTIONS
 // Each answer awards points to characters.
+// Character 1 = index 0
+// Character 25 = index 24
 // =================================
 
 const questions = [
-    {
-        question: "What's your favourate colour(or which colour is it similar to)?",
-        answers: [
-            {text: "red", scores: [2,7,8]},
-            {text: "orange", scores: [7,8]},
-            {text: "yellow", scores: [7,8]},
-            {text: "green", scores: [6,7]}
-            {text: "blue", scores: [0,4,7 ]} 
-            {text: "purple", scores: [4,7]} 
-            {text: "pink", scores: [0,5,7 ]} 
-            {text: "black", scores: [1,3,7]}
-            {text: "white", scores: [5,7]}
-             {text: "brown/beige", scores: [2,7]}
-        ]
-    },
-    {
-        question: "How would people describe you (not how you describe you,even if other's opinions are false)?",
-        answers: [
-            {text: "the shy and scared kid", scores: [3]},
-            {text: "the 'popular' or 'mean' one", scores: [5,6,8]},
-            {text: "focused and studious", scores: [1]}
-            {text: "fun and friendly", scores: [2]}
-            {text: "ambitious", scores: [4,8]}
-            {text: "trouble magnet", scores: [0]
-            {text: "theater kid/strange hobbied child", scores: [0,7]}
-            {text: "very average dude", scores: []}
-            {text: "hootie fruity", scores: [1]}
-            {text: "loner", scores: []}
-        ]
-    },
-    {
-        question: "What animal are you most like?",
-        answers: [
-            {text: "A wolf.Awoooooo", scores: []},
-            {text: "A quiet but prominent moth", scores: [1]},
-            {text: "big colourful butterfly", scores: [5,6]},
-            {text: "a misunderstood scorpion", scores: [7]}
-            {text: "a batty bat", scores: []}
-            {text: "an alert lizard", scores: []}
-            {text: "sly fox", scores: []}
-            {text: "proud bird or lion", scores: [2,4,8]}
-            {text: "clumsy but venemous when provoked snake", scores: [0,3]}
-        ]
-    },
-    {
-        question: "What's your MAIN life goal?",
-        answers: [
-            {text: "to help and take care of others", scores: [7]},
-            {text: "to explore and have fun", scores: [2,4]},
-            {text: "to acheive my goals with any means necessary", scores: [0,3]},
-            {text: "a life of happiness regardless of wealth", scores: [2]}
-            {text: "a life of wealth no matter the job or conditions", scores: [5]}
-            {text: "fame and influence", scores: [6,8]}
-            {text: "do what my heart wants me to do no matter the difficulties and setbacks", scores: [2,4,7]}
-            {text: "I JUST WANT TO MAKE IT TO TUESDAY!!!", scores: [3]}
-            {text: "To prove them all wrong", scores: [1,]}
-        ]
-    },
-    {
-        question: "Which activity sounds best?",
-        answers: [
-            {text: "Drawing,writing or designing", scores: [0]},
-            {text: "Exploring and learning new things", scores: [7]},
-            {text: "Solving puzzles and magic tricks", scores: [1]},
-            {text: "Spending time with friends/socialising", scores: []}
-            {text: "books and tv", scores: [3]}
-            {text: "coding and gaming", scores: []}
-            {text: "music", scores: []}
-            {text: "physical sports/activities", scores: [2,4]}
-            {text: "makeup/dress up/cosplay", scores: [5,8]}
-            {text: "gossip", scores: [6,8]}
-            {text: "studying", scores: []}
-            {text: "baking", scores: []}
-            {text: "gardening", scores: []}
-        ]
-    },
-    {
-        question: "What's your aestetic?",
-        answers: [
-            {text: "traditional(think cultural)", scores: []},
-            {text: "minimalist(simple and clean)", scores: [3,6]},
-            {text: "dark academia/regency(formal and mysterious)", scores: [1,3]},
-            {text: "cottagecore(soft florals)", scores: [5]}
-            {text: "casual/comfy", scores: [2,4]}
-            {text: "light academia", scores: []}
-             {text: "decora/scene/gyaru(or anything bright)", scores: [7,8]}
-             {text: "grungecore", scores: [0]}
-        ]
-    },
-    {
-        question: "What do you resonate with (personality wise)?",
-        answers: [
-            {text: "great winds and storms", scores: [1]},
-            {text: "blazing fire", scores: [4,6,8]},
-            {text: "solar flare", scores: [5]}
-            {text: "dark smokey abyss", scores: [3]}
-            {text: "quiet night", scores: [0]}
-            {text: "a vibrant coral reef", scores: [7]}
-            {text: "mother nature", scores: [2]}
-        ]
-    },
-    {
-        question: "What is your worst quality?",
-        answers: [
-            {text: "easily jealous", scores: [6,8]},
-            {text: "overthinker", scores: [0,3]},
-            {text: "pokerface", scores: [1]},
-            {text: "too talkative", scores: [7]}
-            {text: "spoilt/attention seeking", scores: [2]}
-            {text: "Overconfident", scores: [4,5]}
-        ]
-    },
-    {
-        question: "What kind of character do you think you'd be?",
-        answers: [
-            {text: "one of the main characters", scores: [0,4]},
-            {text: "the villian/antihero", scores: [3,8]},
-            {text: "just a sidecharacter", scores: []},
-            {text: "traumatized therapist", scores: [2]}
-            {text: "doomed platonic/romantic interest", scores: [1,6]}
-            {text: "the sacrifice", scores: [7]}
-            {text: "main love interest", scores: [5]}
-        ]
-    },
-    {
-        question: "What song lyrics are you?",
-        answers: [
-            {text: "'victory's your only payment' and 'fake it till you make it'", scores: [1]},
-            {text: "'One track mind, one track heart, if I fail, I'll fall apart'", scores: [0]},
-            {text: "'make me your radio, turn me up when you feel low'", scores: [2,]},
-            {text: "'those cheerleaders and jocks would be six feet under'", scores: [3]}
-            {text: "'harder, better, faster, stronger, our work is never over'", scores: [4]}
-            {text: "'I sat alone in my tower you were just honing your powers, now I can see it all'", scores: [5]}
-            {text: "'What's wrong with being confident?'", scores: [6]}
-            {text: "'I'm not scared to be seen, I make no apologies, this is me'", scores: [7]}
-            {text: "'Then we'll burn it all down.My, oh my, look at who ends up bigger this time'", scores: [8]}
-            
-            
-        
-        ]
-    }
+
+{
+    question: "What's your favourite colour (or which colour is it similar to)?",
+    answers: [
+        {text: "Red", scores: [2,7,8]},
+        {text: "Orange", scores: [7,8]},
+        {text: "Yellow", scores: [7,8]},
+        {text: "Green", scores: [6,7]},
+        {text: "Blue", scores: [0,4,7]},
+        {text: "Purple", scores: [4,7]},
+        {text: "Pink", scores: [0,5,7]},
+        {text: "Black", scores: [1,3,7]},
+        {text: "White", scores: [5,7]},
+        {text: "Brown/beige", scores: [2,7]}
+    ]
+},
+
+{
+    question: "How would people describe you?",
+    answers: [
+        {text: "The shy and scared kid", scores: [3]},
+        {text: "The 'popular' or 'mean' one", scores: [5,6,8]},
+        {text: "Focused and studious", scores: [1]},
+        {text: "Fun and friendly", scores: [2]},
+        {text: "Ambitious", scores: [4,8]},
+        {text: "Trouble magnet", scores: [0]},
+        {text: "Theatre kid / strange-hobby child", scores: [0,7]},
+        {text: "Very average dude", scores: []},
+        {text: "Hootie fruity", scores: [1]},
+        {text: "Loner", scores: []}
+    ]
+},
+
+{
+    question: "What animal are you most like?",
+    answers: [
+        {text: "A wolf. Awoooooo", scores: []},
+        {text: "A quiet but prominent moth", scores: [1]},
+        {text: "Big colourful butterfly", scores: [5,6]},
+        {text: "A misunderstood scorpion", scores: [7]},
+        {text: "A batty bat", scores: []},
+        {text: "An alert lizard", scores: []},
+        {text: "Sly fox", scores: []},
+        {text: "Proud bird or lion", scores: [2,4,8]},
+        {text: "Clumsy but venomous when provoked snake", scores: [0,3]}
+    ]
+},
+
+{
+    question: "What's your MAIN life goal?",
+    answers: [
+        {text: "To help and take care of others", scores: [7]},
+        {text: "To explore and have fun", scores: [2,4]},
+        {text: "To achieve my goals with any means necessary", scores: [0,3]},
+        {text: "A life of happiness regardless of wealth", scores: [2]},
+        {text: "A life of wealth no matter the job or conditions", scores: [5]},
+        {text: "Fame and influence", scores: [6,8]},
+        {text: "Follow my heart despite difficulties and setbacks", scores: [2,4,7]},
+        {text: "I JUST WANT TO MAKE IT TO TUESDAY!!!", scores: [3]},
+        {text: "To prove them all wrong", scores: [1]}
+    ]
+},
+
+{
+    question: "Which activity sounds best?",
+    answers: [
+        {text: "Drawing, writing or designing", scores: [0]},
+        {text: "Exploring and learning new things", scores: [7]},
+        {text: "Solving puzzles and magic tricks", scores: [1]},
+        {text: "Spending time with friends / socialising", scores: []},
+        {text: "Books and TV", scores: [3]},
+        {text: "Coding and gaming", scores: []},
+        {text: "Music", scores: []},
+        {text: "Physical sports / activities", scores: [2,4]},
+        {text: "Makeup / dress up / cosplay", scores: [5,8]},
+        {text: "Gossip", scores: [6,8]},
+        {text: "Studying", scores: []},
+        {text: "Baking", scores: []},
+        {text: "Gardening", scores: []}
+    ]
+},
+
+{
+    question: "What's your aesthetic?",
+    answers: [
+        {text: "Traditional (think cultural)", scores: []},
+        {text: "Minimalist (simple and clean)", scores: [3,6]},
+        {text: "Dark academia / regency (formal and mysterious)", scores: [1,3]},
+        {text: "Cottagecore (soft florals)", scores: [5]},
+        {text: "Casual / comfy", scores: [2,4]},
+        {text: "Light academia", scores: []},
+        {text: "Decora / scene / gyaru (bright styles)", scores: [7,8]},
+        {text: "Grungecore", scores: [0]}
+    ]
+},
+
+{
+    question: "What do you resonate with (personality-wise)?",
+    answers: [
+        {text: "Great winds and storms", scores: [1]},
+        {text: "Blazing fire", scores: [4,6,8]},
+        {text: "Solar flare", scores: [5]},
+        {text: "Dark smoky abyss", scores: [3]},
+        {text: "Quiet night", scores: [0]},
+        {text: "A vibrant coral reef", scores: [7]},
+        {text: "Mother nature", scores: [2]}
+    ]
+},
+
+{
+    question: "What is your worst quality?",
+    answers: [
+        {text: "Easily jealous", scores: [6,8]},
+        {text: "Overthinker", scores: [0,3]},
+        {text: "Poker face", scores: [1]},
+        {text: "Too talkative", scores: [7]},
+        {text: "Spoilt / attention seeking", scores: [2]},
+        {text: "Overconfident", scores: [4,5]}
+    ]
+},
+
+{
+    question: "What kind of character do you think you'd be?",
+    answers: [
+        {text: "One of the main characters", scores: [0,4]},
+        {text: "The villain / antihero", scores: [3,8]},
+        {text: "Just a side character", scores: []},
+        {text: "The therapist of the group", scores: [2]},
+        {text: "A doomed love interest", scores: [1,6]},
+        {text: "The sacrifice", scores: [7]},
+        {text: "The main love interest", scores: [5]}
+    ]
+},
+
+{
+    question: "Which music mood fits you best?",
+    answers: [
+        {text: "Determined and ambitious", scores: [1]},
+        {text: "Focused and intense", scores: [0]},
+        {text: "Warm and comforting", scores: [2]},
+        {text: "Dark and rebellious", scores: [3]},
+        {text: "Energetic and unstoppable", scores: [4]},
+        {text: "Elegant and dramatic", scores: [5]},
+        {text: "Confident and bold", scores: [6]},
+        {text: "Bright and inspiring", scores: [7]},
+        {text: "Chaotic and fiery", scores: [8]}
+    ]
+}
+
 ];
 
 // =================================
@@ -299,20 +318,24 @@ let currentQuestion = 0;
 let scores = Array(25).fill(0);
 
 function showQuestion() {
+
     const q = questions[currentQuestion];
 
     document.getElementById("question").textContent = q.question;
+
     document.getElementById("progress").textContent =
-        "Question " + (currentQuestion + 1) + " of 10";
+        "Question " + (currentQuestion + 1) + " of " + questions.length;
 
     const answerArea = document.getElementById("answers");
     answerArea.innerHTML = "";
 
     q.answers.forEach(answer => {
+
         const button = document.createElement("button");
         button.textContent = answer.text;
 
         button.onclick = function() {
+
             answer.scores.forEach(index => {
                 scores[index]++;
             });
@@ -331,10 +354,12 @@ function showQuestion() {
 }
 
 function showResult() {
+
     document.getElementById("quizArea").style.display = "none";
     document.getElementById("result").style.display = "block";
 
     const highestScore = Math.max(...scores);
+
     const winners = characters.filter((character, index) =>
         scores[index] === highestScore
     );
@@ -351,6 +376,7 @@ function showResult() {
 }
 
 function restartQuiz() {
+
     currentQuestion = 0;
     scores = Array(25).fill(0);
 
@@ -367,10 +393,3 @@ showQuestion();
 </body>
 </html>
 
-
-        </section>
-
-    </main>
-
-</body>
-</html>
