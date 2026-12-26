@@ -14,7 +14,14 @@
 
         .game-intro {
             text-align: center;
-            padding: 100px 20px 20px;
+            padding: 20px 20px 20px;
+            color: darkkhaki;
+            font-size: 300%;
+        }
+
+        .game-intro h1,
+        .game-intro p {
+            font-size: 1em;
         }
 
         .quiz {
@@ -49,18 +56,6 @@
         #progress {
             margin-bottom: 20px;
         }
-
-        .start-button {
-            display: inline-block;
-            background-color: #ef91a7;
-            color: #241923;
-            padding: 15px 30px;
-            border-radius: 10px;
-            font-size: 20px;
-            font-weight: bold;
-            cursor: pointer;
-            border: none;
-        }
     </style>
 </head>
 
@@ -79,14 +74,6 @@
             <h1>Miralinx Games!</h1>
             <p>Welcome to the Miralinx games page!</p>
             <p>Choose a game below and have fun!</p>
-
-            <h2>Personality Quiz</h2>
-            <p>Which Miralinx character are you?</p>
-
-            <button class="start-button"
-                onclick="document.getElementById('quiz').scrollIntoView({behavior: 'smooth'});">
-                Take the Quiz!
-            </button>
         </section>
 
         <div class="quiz" id="quiz">
@@ -153,7 +140,6 @@ const characters = [
 
 // =================================
 // QUESTIONS
-// Each answer awards points to characters.
 // Character 1 = index 0
 // Character 25 = index 24
 // =================================
@@ -392,4 +378,3 @@ showQuestion();
 
 </body>
 </html>
-
